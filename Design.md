@@ -1,2 +1,2 @@
-![Patient sequence diagram](https://github.com/ojaspatwardhan/cs5610-project/blob/master/Patient%20Sequence%20Diagram.jpeg)![Class diagram](https://github.com/ojaspatwardhan/cs5610-project/blob/master/Class%20Diagram%20for%20Pathology%20Lab.jpeg)
+![Patient staff sequence diagram](https://github.com/ojaspatwardhan/cs5610-project/blob/master/Staff%20Patient%20Sequence%20Diagram.jpeg)![Patient sequence diagram](https://github.com/ojaspatwardhan/cs5610-project/blob/master/Patient%20Sequence%20Diagram.jpeg)![Class diagram](https://github.com/ojaspatwardhan/cs5610-project/blob/master/Class%20Diagram%20for%20Pathology%20Lab.jpeg)
 ![API sequence diagram](https://github.com/ojaspatwardhan/cs5610-project/blob/master/API%20Sequence%20Diagram.jpeg)
