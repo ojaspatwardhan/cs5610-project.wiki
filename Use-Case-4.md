@@ -1,0 +1,5 @@
+# Logging in as technician -
+* If you log in as technician, you will be directed to the technician page where you will see all the appointments(domain object) which have been booked with the technician.
+
+# Logging in as admin -
+* If you log in as admin, you will be directed to the admin page where you will see all the appointments(domain object) which have been booked.
