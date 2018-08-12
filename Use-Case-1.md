@@ -8,3 +8,4 @@
 * Either ways, set the role of alice to "technician".
 * If you now log in as alice, you will be directed to the technician page where you will see a list of appointments booked with alice with details of the patients.
 * So if you have booked an appointment as a patient the your details will automatically be listed on the technicians page which the technician will see when he/ she logs in.
+* Hence, a patient (user) books an appointment with a technician (user).
