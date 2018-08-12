@@ -3,3 +3,6 @@
 
 # Logging in as admin -
 * If you log in as admin, you will be directed to the admin page where you will see all the appointments(domain object) which have been booked.
+
+# Anonymous user -
+* If you are an anonymous user, then you can go to the symptom checker page and enter a symptom to get a list of all the probable issues and their description based on your symptom.
