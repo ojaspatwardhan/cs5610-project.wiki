@@ -8,6 +8,9 @@ Create a local mongodb database called webdev-project using the command "use web
 # Changing package.json in frontend -
 * Change the start command under "scripts" to "ng serve" and remove the heroku-postbuild field.
 
+# Changing system time to IST(UTC +05:30) -
+* Change the system time to IST as this is essential to schedule an appointment.
+
 ## The below procedure has to be done only once for the initial user you create.
 1) Go to home page.
 2) Click on Sign Up and create an account with username and password. Note that password must be at least 8 characters in length otherwise an error message will be displayed.
