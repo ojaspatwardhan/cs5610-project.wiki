@@ -7,3 +7,4 @@
 * If the admin wants to Create/ Edit a user, the admin can click on the Create/ Edit button to go to the edit page where users can be created and/ or edited.
 * The admin can also go to his/ her profile page by clicking on the profile button to update his/ her own credentials.
 * On the admin profile page, there is also an option to go back to the admin page.
+* Can also request for email id and password by clicking on forgot password in the login modal.
