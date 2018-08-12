@@ -1,5 +1,12 @@
 # Creating a local Mongodb database -
-Create a local mongodb database called webdev-project.
+Create a local mongodb database called webdev-project using the command "use webdev-project".
+
+# Changing server.js in node-mongodb-user-profile -
+* Go to server.js in backend and change the mongoose.connect url to "mongodb://localhost/webdev-project".
+* Change the Access-Control-Allow-Origin value to "http://localhost:4200".
+
+# Changing package.json in frontend -
+* Change the start command under "scripts" to "ng serve" and remove the heroku-postbuild field.
 
 ## The below procedure has to be done only once for the initial user you create.
 1) Go to home page.
