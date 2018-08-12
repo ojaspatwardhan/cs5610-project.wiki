@@ -11,3 +11,4 @@
 * The user can reschedule by clicking on the book button.
 * The appointment details will be updated and the new appointment with updated time will be displayed.
 * If the user does not confirm the appointment, then it will not be displayed on his/ her profile page.
+* Can also request for email id and password by clicking on forgot password in the login modal.
