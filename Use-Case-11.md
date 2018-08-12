@@ -1,0 +1,2 @@
+# Logging in as admin -
+* After logging in as admin, you can either click on users where you will have an option to remove users or you can click on Create/ Edit users and remove a user from that page.
