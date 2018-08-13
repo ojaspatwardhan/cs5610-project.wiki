@@ -11,6 +11,8 @@ Create a local mongodb database called webdev-project using the command "use web
 # Changing system time to IST(UTC +05:30) -
 * Change the system time to IST as this is essential to schedule an appointment.
 
+## On the contact us page, your query will be sent to webdev.summer.project@gmail.com. Similarly the email you enter in the footer to get in touch will also be sent to the above email id.
+
 ## The below procedure has to be done only once for the initial user you create.
 1) Go to home page.
 2) Click on Sign Up and create an account with username and password. Note that password must be at least 8 characters in length otherwise an error message will be displayed.
