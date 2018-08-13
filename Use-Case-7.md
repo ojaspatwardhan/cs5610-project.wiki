@@ -1,2 +1,2 @@
-# Anonymous user -
-* If you browse the website as an anonymous user, you can go to the symptom checker page and enter a symptom (object) from the list to get a list of probable issues (object).
+# Symptom Checker -
+* If you browse the website without logging in you cannot make an appointment, however, you can go to the symptom checker page and enter a symptom (domain object) from the list to get a list of probable issues (domain object).
