@@ -13,7 +13,7 @@ Create a local mongodb database called webdev-project using the command "use web
 
 ## On the contact us page, your query will be sent to webdev.summer.project@gmail.com. Similarly the email you enter in the footer to get in touch will also be sent to the above email id.
 
-# External API's user -
+# External API's used -
 * Appointment scheduling - onsched scheduling API.
 * Symptom checker - apimed API.
 
