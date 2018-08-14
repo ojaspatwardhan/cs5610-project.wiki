@@ -11,7 +11,7 @@ Create a local mongodb database called webdev-project using the command "use web
 # Changing system time to IST(UTC +05:30) -
 * Change the system time to IST as this is essential to schedule an appointment. This is because of the way the appointment scheduling external API functions.
 
-## On the contact us page, your query will be sent to webdev.summer.project@gmail.com. Similarly the email you enter in the footer to get in touch will also be sent to the above email id.
+## On the contact us page, your query will be sent to webdev.summer.project@gmail.com. Similarly the email id you enter in the footer and contact us page to get in touch will also be sent to the above email id.
 
 # External API's used -
 * Appointment scheduling - onsched scheduling API.
