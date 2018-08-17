@@ -1,2 +1,2 @@
 # Logging in as a technician -
-If you log in as a technician, you can search for all the appointments booked with you either by using the patients name or the appointment status i.e (Booked - BK, Cancelled - CN) etc.
+If you log in as a technician, you can search for all the appointments booked with you either by using the patients name or the appointment status i.e (Booked - BK) etc. Only appointments booked with the technician appear on the technician page.
