@@ -1,2 +1,2 @@
 # Symptom Checker -
-* If you browse the website without logging in you cannot make an appointment, however, you can go to the symptom checker page and enter a symptom (domain object) from the list to get a list of probable issues (domain object).
+* If you browse the website without logging in you cannot book an appointment, however, you can go to the symptom checker page and enter a symptom (domain object) from the list to get a list of probable issues (domain object).
